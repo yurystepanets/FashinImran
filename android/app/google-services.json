@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "813175828775",
+    "project_id": "monti-d7a0d",
+    "storage_bucket": "monti-d7a0d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813175828775:android:ae07960658a1157bfdb902",
+        "android_client_info": {
+          "package_name": "com.showbox.fashionimran"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQUnVLUSkSFLDPmPeAGLQk6HFIsAQvLoA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
